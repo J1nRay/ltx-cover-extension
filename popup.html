@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body { width: 320px; margin: 0; padding: 14px; font: 13px/1.6 "Segoe UI", "Microsoft YaHei", sans-serif; color: #222; }
+    h1 { font-size: 15px; margin: 0 0 10px; }
+    label { display: block; margin: 8px 0 4px; color: #555; }
+    input { width: 100%; box-sizing: border-box; padding: 6px 8px; border: 1px solid #ccc; border-radius: 6px; }
+    button { margin-top: 12px; width: 100%; padding: 8px 0; border: 0; border-radius: 6px; background: #2563eb; color: #fff; font-size: 14px; cursor: pointer; }
+    button:disabled { background: #93b4f5; cursor: not-allowed; }
+    #status { margin-top: 10px; padding: 8px; min-height: 20px; background: #f5f5f5; border-radius: 6px; white-space: pre-wrap; word-break: break-all; }
+    .hint { color: #888; font-size: 12px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>LTX 信息提取器</h1>
+  <label for="baseFolder">保存子目录（位于浏览器下载目录内，用 \ 表示层级）</label>
+  <input id="baseFolder" placeholder="例如：LTX信息 或 影库\信息" />
+  <button id="start">开始提取并下载</button>
+  <div id="status">就绪</div>
+  <div class="hint">提示：「开始提取」会自动滚动加载全部并下载；若只需增量部分，直接在页面上勾选卡片，用左下角的「提取选中」按钮。</div>
+  <script src="popup.js"></script>
+</body>
+</html>
